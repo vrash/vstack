@@ -4,6 +4,8 @@ Agent skills for the founder who builds the product and runs the company.
 
 One day you are shaping a data model and chasing a bug. The same afternoon you are nudging a prospect, scoring a tender, and setting up an agent to watch a campaign. vstack gives your agents one way of working across all of it: short plain replies, real checks, and nothing leaves the building without a yes.
 
+![vstack skills board: Mode, then Think, Build, Run and Close](assets/vstack-board.svg)
+
 vstack is a folder of plain Agent Skills. Each skill is one markdown file at `skills/<name>/SKILL.md`. They work in Claude, Claude Code, Codex, Cursor, and any other agent that reads the Agent Skills format.
 
 ## Install

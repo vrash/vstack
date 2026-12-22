@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="808" viewBox="0 0 1200 808" role="img" aria-label="vstack skills board">
+<rect width="1200" height="808" rx="16" fill="#f8fafc"/>
+<text x="40" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#0f172a" text-anchor="start">vstack</text>
+<text x="168" y="62" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="400" fill="#475569" text-anchor="start">20 agent skills for the founder who builds the product and runs the company</text>
+<rect x="40" y="92" width="1120" height="112" rx="12" fill="#f1f5f9" stroke="#cbd5e1"/>
+<text x="60" y="126" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#334155" text-anchor="start" letter-spacing="1.5">MODE</text>
+<text x="60" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">Start every</text>
+<text x="60" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#64748b" text-anchor="start">session here</text>
+<rect x="210.0" y="116" width="450.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="210.0" y="116" width="5" height="64" rx="2" fill="#334155"/>
+<text x="228.0" y="143" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/vrash-mode</text>
+<text x="228.0" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Working style. Routes to the rest.</text>
+<rect x="680.0" y="116" width="450.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="680.0" y="116" width="5" height="64" rx="2" fill="#334155"/>
+<text x="698.0" y="143" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/vstack-help</text>
+<text x="698.0" y="165" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Not sure? Picks the right skill.</text>
+<rect x="40.0" y="236" width="265.0" height="498" rx="12" fill="#f5f3ff"/>
+<rect x="40.0" y="236" width="265.0" height="40" rx="12" fill="#7c3aed"/>
+<rect x="40.0" y="264" width="265.0" height="12" fill="#7c3aed"/>
+<text x="56.0" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="1.5">THINK</text>
+<text x="289.0" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#ffffff" text-anchor="end">4 skills</text>
+<rect x="50.0" y="286" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="50.0" y="286" width="5" height="64" rx="2" fill="#7c3aed"/>
+<text x="68.0" y="313" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/grill</text>
+<text x="68.0" y="335" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Questions until no assumptions</text>
+<rect x="50.0" y="360" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="50.0" y="360" width="5" height="64" rx="2" fill="#7c3aed"/>
+<text x="68.0" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/sharpen</text>
+<text x="68.0" y="409" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Deeper work, not more work</text>
+<rect x="50.0" y="434" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="50.0" y="434" width="5" height="64" rx="2" fill="#7c3aed"/>
+<text x="68.0" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/go-no-go</text>
+<text x="68.0" y="483" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Score a lead, tender or deal</text>
+<rect x="50.0" y="508" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="50.0" y="508" width="5" height="64" rx="2" fill="#7c3aed"/>
+<text x="68.0" y="535" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/eli5</text>
+<text x="68.0" y="557" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Say it again, plainly</text>
+<path d="M308.0 256 l12 0 m-5 -5 l5 5 l-5 5" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="325.0" y="236" width="265.0" height="498" rx="12" fill="#eff6ff"/>
+<rect x="325.0" y="236" width="265.0" height="40" rx="12" fill="#2563eb"/>
+<rect x="325.0" y="264" width="265.0" height="12" fill="#2563eb"/>
+<text x="341.0" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="1.5">BUILD</text>
+<text x="574.0" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#ffffff" text-anchor="end">6 skills</text>
+<rect x="335.0" y="286" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="335.0" y="286" width="5" height="64" rx="2" fill="#2563eb"/>
+<text x="353.0" y="313" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/shape-first</text>
+<text x="353.0" y="335" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Types and signatures first</text>
+<rect x="335.0" y="360" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="335.0" y="360" width="5" height="64" rx="2" fill="#2563eb"/>
+<text x="353.0" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/slice</text>
+<text x="353.0" y="409" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Thin end-to-end slices</text>
+<rect x="335.0" y="434" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="335.0" y="434" width="5" height="64" rx="2" fill="#2563eb"/>
+<text x="353.0" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/prototype</text>
+<text x="353.0" y="483" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Throwaway code, real answer</text>
+<rect x="335.0" y="508" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="335.0" y="508" width="5" height="64" rx="2" fill="#2563eb"/>
+<text x="353.0" y="535" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/debug</text>
+<text x="353.0" y="557" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Show the bug, then fix it</text>
+<rect x="335.0" y="582" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="335.0" y="582" width="5" height="64" rx="2" fill="#2563eb"/>
+<text x="353.0" y="609" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/review</text>
+<text x="353.0" y="631" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Asked? Fits? What breaks?</text>
+<rect x="335.0" y="656" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="335.0" y="656" width="5" height="64" rx="2" fill="#2563eb"/>
+<text x="353.0" y="683" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/verifier</text>
+<text x="353.0" y="705" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Lets agents run your app</text>
+<path d="M593.0 256 l12 0 m-5 -5 l5 5 l-5 5" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="610.0" y="236" width="265.0" height="498" rx="12" fill="#fffbeb"/>
+<rect x="610.0" y="236" width="265.0" height="40" rx="12" fill="#d97706"/>
+<rect x="610.0" y="264" width="265.0" height="12" fill="#d97706"/>
+<text x="626.0" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="1.5">RUN</text>
+<text x="859.0" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#ffffff" text-anchor="end">4 skills</text>
+<rect x="620.0" y="286" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="620.0" y="286" width="5" height="64" rx="2" fill="#d97706"/>
+<text x="638.0" y="313" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/draft</text>
+<text x="638.0" y="335" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Messages sent only on a yes</text>
+<rect x="620.0" y="360" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="620.0" y="360" width="5" height="64" rx="2" fill="#d97706"/>
+<text x="638.0" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/standing-agent</text>
+<text x="638.0" y="409" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Scheduled agents that last</text>
+<rect x="620.0" y="434" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="620.0" y="434" width="5" height="64" rx="2" fill="#d97706"/>
+<text x="638.0" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/trading-bot-guardrails</text>
+<text x="638.0" y="483" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Limits in code, dry run first</text>
+<rect x="620.0" y="508" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="620.0" y="508" width="5" height="64" rx="2" fill="#d97706"/>
+<text x="638.0" y="535" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/unslop</text>
+<text x="638.0" y="557" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Strip the machine writing</text>
+<path d="M878.0 256 l12 0 m-5 -5 l5 5 l-5 5" stroke="#94a3b8" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="895.0" y="236" width="265.0" height="498" rx="12" fill="#f0fdf4"/>
+<rect x="895.0" y="236" width="265.0" height="40" rx="12" fill="#16a34a"/>
+<rect x="895.0" y="264" width="265.0" height="12" fill="#16a34a"/>
+<text x="911.0" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#ffffff" text-anchor="start" letter-spacing="1.5">CLOSE</text>
+<text x="1144.0" y="262" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#ffffff" text-anchor="end">4 skills</text>
+<rect x="905.0" y="286" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="905.0" y="286" width="5" height="64" rx="2" fill="#16a34a"/>
+<text x="923.0" y="313" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/prove-it</text>
+<text x="923.0" y="335" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Check against the real thing</text>
+<rect x="905.0" y="360" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="905.0" y="360" width="5" height="64" rx="2" fill="#16a34a"/>
+<text x="923.0" y="387" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/catch-up</text>
+<text x="923.0" y="409" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">What changed, what waits</text>
+<rect x="905.0" y="434" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="905.0" y="434" width="5" height="64" rx="2" fill="#16a34a"/>
+<text x="923.0" y="461" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/handoff</text>
+<text x="923.0" y="483" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">A note for the next session</text>
+<rect x="905.0" y="508" width="245.0" height="64" rx="8" fill="#ffffff" stroke="#e2e8f0"/>
+<rect x="905.0" y="508" width="5" height="64" rx="2" fill="#16a34a"/>
+<text x="923.0" y="535" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" font-weight="700" fill="#0f172a" text-anchor="start">/learn-from-it</text>
+<text x="923.0" y="557" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="start">Turn corrections into fixes</text>
+<rect x="40" y="746" width="1120" height="44" rx="10" fill="#0f172a"/>
+<text x="600.0" y="774" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#f8fafc" text-anchor="middle">Reversible work just happens. Anything sent, spent, published or deleted waits for your yes.</text>
+</svg>
